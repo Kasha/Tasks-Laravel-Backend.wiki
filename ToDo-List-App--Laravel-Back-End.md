@@ -1,4 +1,4 @@
-Ember Back end: https://github.com/Kasha/Tasks.wiki.git
+ToDo List App Ember Back end: https://github.com/Kasha/Tasks.wiki.git
 
 Liad Kashanovsky, Ember ToDo List App - Quick Starter
 
